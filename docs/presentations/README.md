@@ -2,6 +2,8 @@
 
 Each presentation folder contains a Slidev project and its browser-ready HTML build.
 
+Open a deck from the [presentation index](https://inhotel-io.github.io/overture-data-provider-toolkit/) to play it in your browser.
+
 ## Preview a presentation
 
 From the presentation folder, serve the saved build with Python 3.
@@ -30,3 +32,9 @@ npm run build:html
 ```
 
 Serve the full `previews/slidev/` directory so the deck can load its styles, images, and fonts.
+
+## Publish a presentation
+
+Choose a stable, lowercase URL slug. Run `npx slidev build slides.md` with `--base /overture-data-provider-toolkit/presentations/<slug>/` so Slidev loads its assets from the right folder. Use `--without-notes` for the public build.
+
+On the `gh-pages` branch, put the complete build and any font licenses in `presentations/<slug>/`. Add a link to the root `index.html` and use the deck’s permanent URL in its source README. When updating the index, keep the legacy root slide links pointing to the original deck.
