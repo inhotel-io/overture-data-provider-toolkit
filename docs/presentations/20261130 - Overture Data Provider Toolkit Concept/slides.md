@@ -624,7 +624,7 @@ class: story brief-slide solution-summary
       <tr><td>Providers guess at formats and delivery cadence.</td><td>Guided full drops and scheduled owner-verified updates.</td></tr>
       <tr><td>Overture maps and checks each drop by hand.</td><td>Providers send standardized, license-checked packages with a manifest.</td></tr>
       <tr><td>Data integrity and license issues surface late.</td><td>Immediate validation feedback and analytics.</td></tr>
-      <tr><td>Routine review depends on one analyst.</td><td>Automated checks handle routine drops. analyts reviews exceptions.</td></tr>
+      <tr><td>Routine review depends on one analyst.</td><td>Automated checks handle routine drops. An analyst reviews exceptions.</td></tr>
     </tbody>
   </table>
   <div class="team-celebration" role="img" aria-label="Elliot, Jan, Azam, and Warren celebrating with a four-way high-five"></div>
