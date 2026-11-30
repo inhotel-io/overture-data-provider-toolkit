@@ -1,24 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Overture Data Provider Toolkit Stories - Slidev</title>
-<link rel="icon" href="data:,">
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<meta property="slidev:version" content="53.2.1">
-<meta name="description" content="&quot;The proposal for self-service Places intake, illustrated by inHotel’s first drop&quot;">
-<meta property="og:title" content="Overture Data Provider Toolkit Stories - Slidev">
-<meta property="og:description" content="&quot;The proposal for self-service Places intake, illustrated by inHotel’s first drop&quot;">  <script type="module" crossorigin src="./assets/index-o7gLmDJ6.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-gnUEOKw4.js">
-  <link rel="modulepreload" crossorigin href="./assets/modules/vue-BSbwZYxp.js">
-  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-V4-KMA-J.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-D5DKI7NA.css">
-</head>
-<body>
-  <div id="app"></div>
-  <div id="mermaid-rendering-container"></div>
-  
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse Overture Data Provider Toolkit presentations.">
+    <link rel="icon" href="data:,">
+    <title>Overture Data Provider Toolkit Presentations</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f6f8fa;
+        color: #171b29;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+
+      main {
+        max-width: 42rem;
+        margin: clamp(2rem, 9vw, 6rem) auto;
+        padding: 0 1.25rem;
+      }
+
+      h1 {
+        font-size: clamp(1.9rem, 5vw, 2.75rem);
+        line-height: 1.15;
+      }
+
+      .presentations {
+        display: grid;
+        gap: 1rem;
+        padding: 0;
+        list-style: none;
+      }
+
+      .presentation {
+        padding: 1.5rem;
+        border: 1px solid #ccd5e8;
+        border-radius: 1rem;
+        background: #fff;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 1.3rem;
+      }
+
+      time {
+        color: #505660;
+        font-size: 0.9rem;
+      }
+
+      a {
+        color: #2145a2;
+        font-weight: 650;
+        text-underline-offset: 0.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Overture Data Provider Toolkit Presentations</h1>
+      <ul class="presentations">
+        <li class="presentation">
+          <h2>Overture Data Provider Toolkit Concept</h2>
+          <time datetime="2026-11-30">30 November 2026</time>
+          <p>Follow a Places data provider from onboarding through delivery and Overture intake.</p>
+          <a id="concept-presentation" href="./presentations/20261130-overture-data-provider-toolkit-concept/">Play in browser</a>
+        </li>
+      </ul>
+    </main>
+    <script>
+      if (window.location.hash.startsWith('#/')) {
+        const deck = new URL(document.querySelector('#concept-presentation').href)
+        deck.search = window.location.search
+        deck.hash = window.location.hash
+        window.location.replace(deck.href)
+      }
+    </script>
+  </body>
 </html>
