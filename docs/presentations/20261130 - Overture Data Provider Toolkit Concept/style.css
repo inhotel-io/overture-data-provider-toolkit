@@ -1,0 +1,120 @@
+@import "./brand/story-theme.css";
+
+.story.opening .partnership {
+  position: absolute;
+  right: 32px;
+  bottom: 57px;
+  width: 540px;
+  margin: 0;
+  text-align: center;
+}
+
+.story.opening .partner-art {
+  height: 478px;
+  background: url("./characters/elliot-jan-handshake.webp") center / auto 100% no-repeat;
+}
+
+.story.opening .partnership figcaption {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 450px;
+  margin: 7px auto 0;
+}
+
+.story.opening .partnership strong,
+.story.opening .partnership span {
+  display: block;
+}
+
+.story.opening .partnership strong {
+  color: var(--ink);
+  font-size: 25px;
+  font-weight: 650;
+}
+
+.story.opening .partnership span {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.story.opening .azam-character {
+  position: absolute;
+  right: 62px;
+  bottom: 62px;
+  width: 396px;
+  margin: 0;
+  text-align: center;
+}
+
+.story.opening .azam-character .character-art {
+  display: block;
+  width: 100%;
+  height: 502px;
+  background: url("./characters/azam-full-body.webp") center / contain no-repeat;
+}
+
+.story.opening .azam-character figcaption {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.story.opening .azam-character strong,
+.story.opening .azam-character span {
+  display: block;
+}
+
+.story.opening .azam-character strong {
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 650;
+}
+
+.story.opening .azam-character span {
+  font-size: 15px;
+}
+
+.deck-page-number {
+  position: absolute;
+  right: 68px;
+  bottom: 25px;
+  color: #505660;
+  font: 14px / 1.2 Montserrat, Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.slidev-page:has(.summit-divider) .deck-page-number {
+  color: #fff;
+  font-weight: 650;
+  text-shadow: 0 1px 4px #1b2564;
+}
+
+.story .handoff-person {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.story .handoff-person .portrait-art {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--panel) url("./characters/azam.webp") center / cover no-repeat;
+}
+
+.story .handoff-person strong,
+.story .handoff-person span {
+  display: block;
+}
+
+.story .handoff-person strong {
+  color: var(--teal);
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.story .handoff-person span {
+  color: var(--muted);
+  font-size: 16px;
+}
