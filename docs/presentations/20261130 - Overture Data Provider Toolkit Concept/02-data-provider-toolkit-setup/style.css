@@ -1,0 +1,35 @@
+.story.opening .azam-character {
+  position: absolute;
+  right: 62px;
+  bottom: 62px;
+  width: 396px;
+  margin: 0;
+  text-align: center;
+}
+
+.story.opening .azam-character .character-art {
+  display: block;
+  width: 100%;
+  height: 502px;
+  background: url("../characters/azam-full-body.webp") center / contain no-repeat;
+}
+
+.story.opening .azam-character figcaption {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.story.opening .azam-character strong,
+.story.opening .azam-character span {
+  display: block;
+}
+
+.story.opening .azam-character strong {
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 650;
+}
+
+.story.opening .azam-character span {
+  font-size: 15px;
+}

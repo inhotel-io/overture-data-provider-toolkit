@@ -1,0 +1,13 @@
+{
+  "name": "overture-data-provider-toolkit-stories",
+  "private": true,
+  "scripts": {
+    "preview:slidev": "slidev slides.md",
+    "build:html": "slidev build slides.md --base ./ --out previews/slidev && cp brand/story-assets/montserrat-OFL.txt previews/slidev/",
+    "serve:html": "python3 -m http.server 41766 --bind 127.0.0.1 --directory previews"
+  },
+  "devDependencies": {
+    "@slidev/cli": "53.2.1",
+    "@slidev/theme-default": "0.25.0"
+  }
+}

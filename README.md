@@ -13,4 +13,4 @@ Providers use shared toolkit tools through an agent plugin or CLI. The toolkit p
 | [`plugins/`](plugins/) | Packaging for supported agent clients, starting with Claude and Codex |
 | [`docs/`](docs/) | Requirements, design decisions, and guides for providers and contributors |
 
-The [presentation sharing proposal](docs/presentation.md) describes how reviewers could edit the Slidev source in GitHub or open the dated presentation in a browser.
+The [30 November 2026 concept presentation](docs/presentations/20261130%20-%20Overture%20Data%20Provider%20Toolkit%20Concept/) includes editable Slidev source and a browser-ready snapshot. The [sharing proposal](docs/presentation.md) describes how to give reviewers a hosted playback link.

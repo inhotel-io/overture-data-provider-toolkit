@@ -1,0 +1,49 @@
+@import "./brand/story-theme.css";
+@import "./01-overture-data-provider-onboarding/style.css";
+@import "./02-data-provider-toolkit-setup/style.css";
+
+.deck-page-number {
+  position: absolute;
+  right: 68px;
+  bottom: 25px;
+  color: #505660;
+  font: 14px / 1.2 Montserrat, Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.slidev-page:has(.summit-divider) .deck-page-number {
+  color: #fff;
+  font-weight: 650;
+  text-shadow: 0 1px 4px #1b2564;
+}
+
+.story .handoff-person {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.story .handoff-person .portrait-art {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--panel) url("./characters/azam.webp") center / cover no-repeat;
+}
+
+.story .handoff-person strong,
+.story .handoff-person span {
+  display: block;
+}
+
+.story .handoff-person strong {
+  color: var(--teal);
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.story .handoff-person span {
+  color: var(--muted);
+  font-size: 16px;
+}
