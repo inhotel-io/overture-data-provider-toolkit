@@ -1,3 +1,3 @@
 # Skills
 
-This directory is for shared agent workflows. The first workflows guide providers through setup, preparing a full Places drop or a scheduled owner-verified increment, and reviewing submission status. Skills call the shared [tools](../tools/).
+Keep shared agent workflows here for provider setup, preparing full Places drops and scheduled owner-verified increments, and checking submission status. Skills call the shared [tools](../tools/).

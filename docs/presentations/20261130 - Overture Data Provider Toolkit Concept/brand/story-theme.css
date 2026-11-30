@@ -11,7 +11,7 @@
   align-items: center;
   position: relative;
   padding: 0 64px 0 80px;
-  background: #34378b url("./story-assets/summit-section-map.png") center / cover no-repeat;
+  background: #34378b url("./story-assets/overture-section-map.webp") center / cover no-repeat;
   color: #fff;
   font-family: Montserrat, Arial, sans-serif;
   text-align: left;
@@ -23,7 +23,7 @@
   left: 44px;
   width: 187px;
   height: 57px;
-  background: url("./story-assets/summit-section-wordmark.png") center / contain no-repeat;
+  background: url("./story-assets/overture-section-wordmark.webp") center / contain no-repeat;
   content: "";
 }
 
@@ -67,14 +67,14 @@
 
 .slidev-layout.story.opening {
   padding-top: 42px;
-  background-image: url("./story-assets/ssp-cover-circles.png");
+  background-image: url("./story-assets/overture-cover-circles.webp");
   background-position: top right;
   background-repeat: no-repeat;
   background-size: 980px auto;
 }
 
 .slidev-layout.story.process-opening {
-  background-image: url("./story-assets/ssp-cover-circles.png");
+  background-image: url("./story-assets/overture-cover-circles.webp");
   background-position: top 9px right 10px;
   background-repeat: no-repeat;
   background-size: 290px auto;
@@ -85,7 +85,7 @@
   width: 188px;
   height: 58px;
   margin-bottom: 42px;
-  background: url("./story-assets/overture-logo.png") left center / contain no-repeat;
+  background: url("./story-assets/overture-logo.webp") left center / contain no-repeat;
   content: "";
 }
 
@@ -258,7 +258,7 @@
   left: 44px;
   width: 156px;
   height: 48px;
-  background: url("./story-assets/overture-logo.png") left center / contain no-repeat;
+  background: url("./story-assets/overture-logo.webp") left center / contain no-repeat;
   content: "";
 }
 

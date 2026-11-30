@@ -1,3 +1,6 @@
 # Plugins
 
-This directory is for agent-client packaging. [Claude](claude/) and [Codex](codex/) are the initial targets. Each package will expose the shared [skills](../skills/) and [tools](../tools/) through its client’s plugin interface.
+Keep client-specific packaging here. Use the shared [skills](../skills/) and [tools](../tools/) in each client package.
+
+- [Claude](claude/)
+- [Codex](codex/)

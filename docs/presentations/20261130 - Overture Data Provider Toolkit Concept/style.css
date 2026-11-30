@@ -1,6 +1,77 @@
 @import "./brand/story-theme.css";
-@import "./01-overture-data-provider-onboarding/style.css";
-@import "./02-data-provider-toolkit-setup/style.css";
+
+.story.opening .partnership {
+  position: absolute;
+  right: 32px;
+  bottom: 57px;
+  width: 540px;
+  margin: 0;
+  text-align: center;
+}
+
+.story.opening .partner-art {
+  height: 478px;
+  background: url("./characters/elliot-jan-handshake.webp") center / auto 100% no-repeat;
+}
+
+.story.opening .partnership figcaption {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 450px;
+  margin: 7px auto 0;
+}
+
+.story.opening .partnership strong,
+.story.opening .partnership span {
+  display: block;
+}
+
+.story.opening .partnership strong {
+  color: var(--ink);
+  font-size: 25px;
+  font-weight: 650;
+}
+
+.story.opening .partnership span {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.story.opening .azam-character {
+  position: absolute;
+  right: 62px;
+  bottom: 62px;
+  width: 396px;
+  margin: 0;
+  text-align: center;
+}
+
+.story.opening .azam-character .character-art {
+  display: block;
+  width: 100%;
+  height: 502px;
+  background: url("./characters/azam-full-body.webp") center / contain no-repeat;
+}
+
+.story.opening .azam-character figcaption {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.story.opening .azam-character strong,
+.story.opening .azam-character span {
+  display: block;
+}
+
+.story.opening .azam-character strong {
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 650;
+}
+
+.story.opening .azam-character span {
+  font-size: 15px;
+}
 
 .deck-page-number {
   position: absolute;
